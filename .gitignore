@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+node_modules/
+*.exe
+*.zip
+*.csv
+*.pdf
+*.docx
+*.json
+*.log
